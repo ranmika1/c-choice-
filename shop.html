@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop | C Choice Perfumes</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: { colors: { gold: { 400: '#FBBF24', 500: '#F59E0B' }, dark: '#0f172a' }, fontFamily: { sans: ['Inter', 'sans-serif'], serif: ['Playfair Display', 'serif'] } }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-dark text-white font-sans antialiased">
+    <!-- Navbar -->
+    <nav class="fixed w-full z-50 bg-slate-900 border-b border-white/10 px-4 py-4" id="navbar">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-serif font-bold text-transparent bg-clip-text bg-gradient-to-r from-gold-400 to-yellow-200">
+                C CHOICE
+            </a>
+            <div class="hidden md:flex space-x-8">
+                <a href="index.html" class="text-gray-300 hover:text-gold-400">Home</a>
+                <a href="shop.html" class="text-gold-400">Shop</a>
+                <a href="about.html" class="text-gray-300 hover:text-gold-400">About</a>
+                <a href="contact.html" class="text-gray-300 hover:text-gold-400">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header Grid Background -->
+    <div class="pt-32 pb-16 bg-slate-900 border-b border-white/5 relative overflow-hidden text-center">
+        <h1 class="text-5xl font-serif font-bold mb-4">Our <span class="text-gold-500">Collection</span></h1>
+        <p class="text-gray-400">Find the perfect scent that matches your personality.</p>
+    </div>
+
+    <!-- Shop Content -->
+    <div class="max-w-7xl mx-auto px-4 py-16 flex flex-col md:flex-row gap-8">
+        <!-- Sidebar filters -->
+        <div class="w-full md:w-1/4 bg-slate-900/50 p-6 rounded-xl border border-white/10 h-fit">
+            <h3 class="font-bold text-lg text-gold-400 mb-4 border-b border-white/10 pb-2">Categories</h3>
+            <ul class="space-y-3 text-gray-300">
+                <li><label><input type="checkbox" checked class="accent-gold-500"> All (12)</label></li>
+                <li><label><input type="checkbox" class="accent-gold-500"> Woody (4)</label></li>
+                <li><label><input type="checkbox" class="accent-gold-500"> Floral (3)</label></li>
+                <li><label><input type="checkbox" class="accent-gold-500"> Fresh (5)</label></li>
+            </ul>
+        </div>
+        
+        <!-- Grid -->
+        <div class="w-full md:w-3/4 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+             <div class="group product-card rounded-2xl p-4">
+                <img src="https://images.unsplash.com/photo-1541643600914-78b084683601?q=80&w=400" alt="Perfume" class="w-full h-64 object-cover rounded-xl mb-4">
+                <h3 class="text-lg font-serif font-bold">Midnight Aura</h3>
+                <p class="text-gold-400">$120.00</p>
+                <button class="w-full mt-4 border border-gold-500 text-gold-400 py-2 rounded-lg hover:bg-gold-500 hover:text-dark transition">Add to Cart</button>
+             </div>
+             <div class="group product-card rounded-2xl p-4">
+                <img src="https://images.unsplash.com/photo-1590156546946-eb5f37048927?q=80&w=400" alt="Perfume" class="w-full h-64 object-cover rounded-xl mb-4">
+                <h3 class="text-lg font-serif font-bold">Royal Gold</h3>
+                <p class="text-gold-400">$145.00</p>
+                <button class="w-full mt-4 border border-gold-500 text-gold-400 py-2 rounded-lg hover:bg-gold-500 hover:text-dark transition">Add to Cart</button>
+             </div>
+             <div class="group product-card rounded-2xl p-4">
+                <img src="https://images.unsplash.com/photo-1588405748880-12d1d2a59f75?q=80&w=400" alt="Perfume" class="w-full h-64 object-cover rounded-xl mb-4">
+                <h3 class="text-lg font-serif font-bold">Ocean Breeze</h3>
+                <p class="text-gold-400">$95.00</p>
+                <button class="w-full mt-4 border border-gold-500 text-gold-400 py-2 rounded-lg hover:bg-gold-500 hover:text-dark transition">Add to Cart</button>
+             </div>
+             <div class="group product-card rounded-2xl p-4">
+                <img src="https://images.unsplash.com/photo-1615634260167-c8cdede054de?q=80&w=400" alt="Perfume" class="w-full h-64 object-cover rounded-xl mb-4">
+                <h3 class="text-lg font-serif font-bold">Velvet Rose</h3>
+                <p class="text-gold-400">$110.00</p>
+                <button class="w-full mt-4 border border-gold-500 text-gold-400 py-2 rounded-lg hover:bg-gold-500 hover:text-dark transition">Add to Cart</button>
+             </div>
+             <div class="group product-card rounded-2xl p-4">
+                <img src="https://images.unsplash.com/photo-1594035910387-fea47794261f?q=80&w=400" alt="Perfume" class="w-full h-64 object-cover rounded-xl mb-4">
+                <h3 class="text-lg font-serif font-bold">Amber Wood</h3>
+                <p class="text-gold-400">$135.00</p>
+                <button class="w-full mt-4 border border-gold-500 text-gold-400 py-2 rounded-lg hover:bg-gold-500 hover:text-dark transition">Add to Cart</button>
+             </div>
+             <div class="group product-card rounded-2xl p-4">
+                <img src="https://images.unsplash.com/photo-1595535373300-d41c8814df35?q=80&w=400" alt="Perfume" class="w-full h-64 object-cover rounded-xl mb-4">
+                <h3 class="text-lg font-serif font-bold">Crystal Blanc</h3>
+                <p class="text-gold-400">$105.00</p>
+                <button class="w-full mt-4 border border-gold-500 text-gold-400 py-2 rounded-lg hover:bg-gold-500 hover:text-dark transition">Add to Cart</button>
+             </div>
+        </div>
+    </div>
+</body>
+</html>

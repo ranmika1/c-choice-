@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>C Choice Perfumes | Elegance in Every Drop</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: { colors: { gold: { 400: '#FBBF24', 500: '#F59E0B' }, dark: '#0f172a' }, fontFamily: { sans: ['Inter', 'sans-serif'], serif: ['Playfair Display', 'serif'] } }
+            }
+        }
+    </script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-dark text-white font-sans antialiased overflow-x-hidden">
+    <!-- Navbar -->
+    <nav class="fixed w-full z-50 transition-all duration-300 py-4" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center">
+                <a href="index.html"
+                    class="text-3xl font-serif font-bold text-transparent bg-clip-text bg-gradient-to-r from-gold-400 to-yellow-200">
+                    C CHOICE
+                </a>
+                <div class="hidden md:flex space-x-8 items-center">
+                    <a href="index.html" class="text-gold-400 font-medium hover-underline">Home</a>
+                    <a href="shop.html" class="text-gray-300 hover:text-gold-400 hover-underline transition">Shop</a>
+                    <a href="about.html" class="text-gray-300 hover:text-gold-400 hover-underline transition">About</a>
+                    <a href="contact.html"
+                        class="text-gray-300 hover:text-gold-400 hover-underline transition">Contact</a>
+                    <a href="shop.html"
+                        class="btn-primary px-6 py-2 rounded-full uppercase text-sm font-semibold text-dark">Shop
+                        Now</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="relative h-screen flex items-center justify-center">
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1594035910387-fea47794261f?q=80&w=2000" alt="Hero"
+                class="w-full h-full object-cover opacity-30 animate-slow-zoom">
+            <div class="absolute inset-0 bg-gradient-to-b from-dark/60 via-transparent to-dark"></div>
+        </div>
+        <div class="relative z-10 text-center px-4 fade-in-up mt-20">
+            <p class="text-gold-500 uppercase tracking-[0.3em] font-semibold mb-4 text-sm">Elevate Your Senses</p>
+            <h1 class="text-5xl md:text-7xl font-serif font-bold mb-6">Discover Your <span
+                    class="italic text-transparent bg-clip-text bg-gradient-to-r from-gold-400 to-yellow-200">Signature</span>
+            </h1>
+            <p class="text-lg text-gray-300 mb-8 max-w-2xl mx-auto font-light">Exquisite luxury perfumes crafted with
+                passion for the refined individual.</p>
+            <a href="shop.html"
+                class="btn-primary inline-block px-8 py-4 rounded-full uppercase tracking-wider font-semibold text-dark hover:-translate-y-1 transition">Explore
+                Collection</a>
+        </div>
+    </section>
+
+    <!-- Top Selling Products -->
+    <section class="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16 fade-in-scroll">
+            <h2 class="text-4xl font-serif font-bold mb-4">Our <span class="text-gold-500">Bestsellers</span></h2>
+            <p class="text-gray-400">Timeless classics loved by enthusiasts globally.</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+            <!-- P1 -->
+            <div class="group product-card rounded-2xl p-6 fade-in-scroll">
+                <div class="relative h-80 mb-6 overflow-hidden rounded-xl">
+                    <img src="https://images.unsplash.com/photo-1541643600914-78b084683601?q=80&w=800" alt="Product 1"
+                        class="w-full h-full object-cover transition duration-700 group-hover:scale-110">
+                </div>
+                <div class="text-center">
+                    <h3 class="text-xl font-serif font-bold mb-1">Midnight Aura</h3>
+                    <p class="text-gray-400 text-sm mb-3">Oud & Dark Rose</p>
+                    <p class="text-gold-400 font-bold">$120.00</p>
+                </div>
+            </div>
+            <!-- P2 -->
+            <div class="group product-card rounded-2xl p-6 fade-in-scroll" style="transition-delay: 100ms;">
+                <div class="relative h-80 mb-6 overflow-hidden rounded-xl">
+                    <img src="https://images.unsplash.com/photo-1590156546946-eb5f37048927?q=80&w=800" alt="Product 2"
+                        class="w-full h-full object-cover transition duration-700 group-hover:scale-110">
+                </div>
+                <div class="text-center">
+                    <h3 class="text-xl font-serif font-bold mb-1">Royal Gold</h3>
+                    <p class="text-gray-400 text-sm mb-3">Jasmine & Vanilla</p>
+                    <p class="text-gold-400 font-bold">$145.00</p>
+                </div>
+            </div>
+            <!-- P3 -->
+            <div class="group product-card rounded-2xl p-6 fade-in-scroll" style="transition-delay: 200ms;">
+                <div class="relative h-80 mb-6 overflow-hidden rounded-xl">
+                    <img src="https://images.unsplash.com/photo-1588405748880-12d1d2a59f75?q=80&w=800" alt="Product 3"
+                        class="w-full h-full object-cover transition duration-700 group-hover:scale-110">
+                </div>
+                <div class="text-center">
+                    <h3 class="text-xl font-serif font-bold mb-1">Ocean Breeze</h3>
+                    <p class="text-gray-400 text-sm mb-3">Citrus & Sea Salt</p>
+                    <p class="text-gold-400 font-bold">$95.00</p>
+                </div>
+            </div>
+        </div>
+        <div class="text-center mt-12 fade-in-scroll">
+            <a href="shop.html"
+                class="inline-block border-b-2 border-gold-500 text-gold-500 hover:text-yellow-200 transition uppercase tracking-wide pb-1">View
+                Full Shop</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-950 pt-16 pb-8 border-t border-white/10 mt-12">
+        <div class="max-w-7xl mx-auto px-4 text-center text-gray-500">
+            <h2 class="text-2xl font-serif text-gold-500 mb-4">C CHOICE</h2>
+            <p class="mb-6">&copy; 2026 C Choice Perfumes. Crafted with perfection.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

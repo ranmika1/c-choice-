@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | C Choice Perfumes</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: { colors: { gold: { 400: '#FBBF24', 500: '#F59E0B' }, dark: '#0f172a' }, fontFamily: { sans: ['Inter', 'sans-serif'], serif: ['Playfair Display', 'serif'] } }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-dark text-white font-sans antialiased">
+    <nav class="fixed w-full z-50 bg-slate-900 border-b border-white/10 px-4 py-4" id="navbar">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-serif font-bold text-transparent bg-clip-text bg-gradient-to-r from-gold-400 to-yellow-200">C CHOICE</a>
+            <div class="hidden md:flex space-x-8">
+                <a href="index.html" class="text-gray-300">Home</a>
+                <a href="shop.html" class="text-gray-300">Shop</a>
+                <a href="about.html" class="text-gray-300">About</a>
+                <a href="contact.html" class="text-gold-400">Contact</a>
+            </div>
+        </div>
+    </nav>
+    <div class="pt-32 pb-16 px-4">
+        <div class="max-w-2xl mx-auto">
+            <h1 class="text-4xl md:text-5xl font-serif font-bold mb-4 text-center">Get in <span class="text-gold-500">Touch</span></h1>
+            <p class="text-gray-400 text-center mb-10">Have questions about our fragrances? We're here to help.</p>
+            
+            <form class="bg-slate-900/50 p-8 rounded-2xl border border-white/10 space-y-6">
+                <div>
+                    <label class="block text-sm text-gray-400 mb-2">Name</label>
+                    <input type="text" class="w-full bg-slate-800 border border-slate-700 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-gold-500" placeholder="Your Name">
+                </div>
+                <div>
+                    <label class="block text-sm text-gray-400 mb-2">Email</label>
+                    <input type="email" class="w-full bg-slate-800 border border-slate-700 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-gold-500" placeholder="your@email.com">
+                </div>
+                <div>
+                    <label class="block text-sm text-gray-400 mb-2">Message</label>
+                    <textarea class="w-full bg-slate-800 border border-slate-700 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-gold-500 h-32" placeholder="How can we help?"></textarea>
+                </div>
+                <button type="button" class="w-full btn-primary text-dark font-bold py-3 rounded-lg hover:bg-gold-400 transition uppercase tracking-widest text-sm">Send Message</button>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
